@@ -10,3 +10,178 @@
 # AS8068 Microsoft Anycast
 13.107.0.0/16
 204.79.197.0/24
+
+# AS31898 Oracle KR (ordinary transit observed)
+132.145.80.0/20
+140.238.0.0/19
+
+# AS174 (ordinary transit observed)
+38.94.110.0/23
+38.143.8.0/23
+154.48.246.0/23
+154.48.254.0/24
+38.64.92.0/24
+82.129.29.0/24
+82.129.30.0/24
+
+# AS51847 NEAROUTE (ordinary transit observed)
+38.207.129.0/24
+
+# AS398478 PEG TECH (ordinary transit observed)
+104.192.80.0/24
+
+# AS399195 (ordinary transit observed)
+104.192.81.0/24
+
+# AS9911 Singtel (ordinary transit observed)
+103.114.72.0/22
+
+# AS215305 Retzor (ordinary transit observed)
+103.118.208.0/22
+
+# AS134823 Sky Digital (ordinary transit observed)
+103.118.220.0/23
+
+# AS18186 Nebula Global (ordinary transit observed)
+103.118.223.0/24
+
+# AS132203 Tencent HK/SG/US (ordinary transit observed)
+49.51.32.0/20
+49.51.48.0/23
+49.51.52.0/24
+49.51.64.0/21
+49.51.72.0/22
+49.51.176.0/20
+49.51.192.0/20
+49.51.228.0/22
+49.51.232.0/22
+49.51.236.0/24
+49.51.239.0/24
+49.51.240.0/20
+119.28.126.0/23
+170.106.64.0/19
+170.106.96.0/22
+170.106.100.0/23
+170.106.103.0/24
+170.106.104.0/21
+170.106.112.0/23
+170.106.122.0/23
+170.106.124.0/22
+170.106.130.0/23
+170.106.134.0/23
+170.106.136.0/21
+170.106.144.0/20
+170.106.167.0/24
+
+# AS174 / AS402739 (ordinary transit observed)
+38.106.20.0/22
+
+# AS22773 (ordinary transit observed)
+45.207.45.0/24
+
+# AS133199 HK (ordinary transit observed)
+103.74.193.0/24
+
+# AS17561 (ordinary transit observed)
+154.197.48.0/22
+156.224.2.0/23
+
+# AS36898 (ordinary transit observed)
+156.245.13.0/24
+156.245.14.0/24
+156.245.16.0/24
+
+# AS11404 (ordinary transit observed)
+156.245.20.0/22
+154.209.232.0/22
+154.209.236.0/24
+154.209.238.0/23
+
+# AS136907 Huawei HK/SG (ordinary transit observed)
+94.74.120.0/21
+114.119.170.0/23
+119.8.21.0/24
+159.138.0.0/20
+159.138.144.0/21
+
+# AS207190 YUHONET (ordinary transit observed)
+103.145.86.0/23
+178.236.40.0/23
+193.218.38.0/23
+
+# AS63150 (ordinary transit observed)
+103.219.195.0/24
+
+# AS135330 (ordinary transit observed)
+103.79.120.0/24
+103.79.122.0/24
+202.91.36.0/24
+202.91.38.0/24
+
+# AS150008 (ordinary transit observed)
+154.209.252.0/23
+154.209.255.0/24
+
+# AS137410 / AS150706 (ordinary transit observed)
+154.212.129.0/24
+
+# AS17561 / AS209242 (ordinary transit observed)
+154.218.8.0/21
+
+# AS17561 / AS150706 (ordinary transit observed)
+154.220.3.0/24
+156.255.2.0/23
+
+# AS13335 / AS17561 / AS32043 / AS63199 / AS150293 / AS152606 / AS271990 (ordinary transit observed)
+154.223.128.0/19
+
+# AS174 / AS21859 / AS150706 / AS219499 (ordinary transit observed)
+154.48.240.0/22
+
+# AS174 / AS21859 / AS150706 (ordinary transit observed)
+154.48.248.0/22
+
+# AS204770 (ordinary transit observed)
+154.88.3.0/24
+
+# AS17497 (ordinary transit observed)
+193.203.214.0/23
+
+# AS149014 / AS219499 (ordinary transit observed)
+45.192.178.0/23
+
+# AS2914 / AS149014 (ordinary transit observed)
+45.192.180.0/23
+
+# AS132513 (ordinary transit observed)
+45.204.67.0/24
+
+# AS57304 / AS200740 / AS204154 / AS204339 / AS212860 (ordinary transit observed)
+46.8.176.0/21
+
+# AS57494 (ordinary transit observed)
+46.8.196.0/23
+
+# AS53724 (ordinary transit observed)
+103.214.68.0/24
+
+# AS199654 (ordinary transit observed)
+185.227.70.0/24
+
+# AS135120 (ordinary transit observed)
+210.87.200.0/24
+
+# AS51248 / AS213220 / AS215305 (ordinary transit observed)
+45.151.180.0/22
+
+# AS3356 (ordinary transit observed)
+63.215.180.0/22
+
+# AS210528 Navox (ordinary transit observed)
+102.134.56.0/21
+
+# AS5089 / AS199524 (ordinary transit observed)
+193.239.178.0/23
+
+# AS51847 / AS213220 / AS215305 (ordinary transit observed)
+195.78.48.0/23
